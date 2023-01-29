@@ -63,7 +63,18 @@
 
 
 ## 핵심 기능
-자세한 내용을 확인 하고 싶으시면, [Wiki Documentation](https://github.com/ftowards/TeamProject_BikeMapNew/wiki)를 참조 하시면 됩니다.
+### 메인 페이지 화면
+첫 페이지로 렌더링 페이징 입니다.
+
+루트 짜기, 루트 검색, 동행 검색, 후기로 이동 할 수 있습니다.
+
+회원 가입, 로그인 메인페이지에서 이동 할 수 있습니다.
+
+![메인화면1](https://user-images.githubusercontent.com/68071599/215324898-2954a38b-23a3-4536-904e-710fa45c5e3d.png)
+![메인화면2](https://user-images.githubusercontent.com/68071599/215324904-12512860-0586-4616-b179-15b92d10e3b2.png)
+![메인화면3](https://user-images.githubusercontent.com/68071599/215324905-0748bdd3-1db8-402f-91fb-05b26d727814.png)
+![메인화면4](https://user-images.githubusercontent.com/68071599/215324908-ddacc8e1-29c7-4bb3-ac46-7314aaf2c551.png)
+
 
 ## 프로젝트를 통해 느낀점
 팀 프로젝트를 진행하다 보니 우리가 짠 코드가 정말로 괜찮은 코드인지, 설계가 제대로 맞는지 등 수없이 회의를 했던 거 같습니다.  
